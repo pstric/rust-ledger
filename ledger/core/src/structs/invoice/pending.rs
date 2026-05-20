@@ -1,5 +1,5 @@
 use super::base::Base;
-use super::super::super::enums::InvoiceStatus;
+pub(crate) use super::super::super::enums::InvoiceStatus;
 
 pub struct Pending {
     pub super_struct: Base
@@ -16,3 +16,9 @@ impl Pending {
         return Pending{super_struct: base}
     }
 }
+
+// impl fmt::Display for Pending {
+//     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+//         super::base::fmt;
+//     }
+// }

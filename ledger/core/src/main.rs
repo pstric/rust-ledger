@@ -1,6 +1,7 @@
 //! File: ledger/core/src/main.rs
 use clap::Parser;
 
+use crate::api::basic_actions::create::create;
 use crate::enums::InvoiceStatus;
 
 mod api;
@@ -50,4 +51,7 @@ fn main() {
     println!("{}", done.super_struct.store);
     println!("{}", done.super_struct.amount);
     println!("{}", done.super_struct.status);
+
+    let invoice = create("2026-05-19", "Bilka", 18.50, enums::InvoiceStatus::PENDING);
+    println!("{}", invoice);
 }
